@@ -1,0 +1,28 @@
+# SCP-Net Requirements
+# ====================
+# Python dependencies for Semantically Consistent ProtoPNet
+
+# Core dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.21.0
+Pillow>=9.0.0
+tqdm>=4.64.0
+
+# Hugging Face
+datasets>=2.14.0
+transformers>=4.30.0
+
+# Scientific computing
+scikit-learn>=1.0.0
+scipy>=1.9.0
+
+# Visualization
+matplotlib>=3.5.0
+
+# Optional: OpenCV for advanced image processing
+# opencv-python>=4.6.0
+
+# Optional: For experiment tracking
+# wandb>=0.13.0
+# tensorboard>=2.11.0
